@@ -44,3 +44,17 @@ npm run build
 The admin tests use fictional fixtures and mocked Supabase responses to exercise the real server handlers: anonymous and wrong-UID rejection, expired sessions, forwarding the user's JWT, filtering/pagination, status-only updates, and zero-row RLS update failures. They do not log in to the live account or alter live application records. Manual authenticated tests above require the existing administrator account.
 
 For safe public-submission diagnosis, `node scripts/diagnose-submission.mjs` validates configuration without printing credential values. Adding `--submit` deliberately inserts one fictional demo record; it does not read existing applications.
+
+## Internship Submission
+
+- Developer: Swe Zin Aung (Derrick)
+- Organization: @Nexlevr
+- Domain: AI-Native Full Stack
+- Track: Intermediate
+- Quest 1: Internship Application Tracker
+
+This project was developed as an independent,
+AI-assisted internship demonstration using fictional data.
+
+Live Demo:
+https://nexlevr-internship-tracker.vercel.app/
