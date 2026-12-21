@@ -48,13 +48,13 @@ For safe public-submission diagnosis, `node scripts/diagnose-submission.mjs` val
 ## Internship Submission
 
 - Developer: Swe Zin Aung (Derrick)
-- Organization: @Nexlevr
+- Organization: [@Nexlevr](https://github.com/Nexlevr)
 - Domain: AI-Native Full Stack
 - Track: Intermediate
 - Quest 1: Internship Application Tracker
 
-This project was developed as an independent,
-AI-assisted internship demonstration using fictional data.
+  This project was developed as an independent,
+  AI-assisted internship demonstration using fictional data.
 
 Live Demo:
 https://nexlevr-internship-tracker.vercel.app/
